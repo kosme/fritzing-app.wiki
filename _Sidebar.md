@@ -2,7 +2,6 @@
    1. [Mac notes](1.1-Mac-notes)
    1. [Windows notes](1.2-Windows-notes)
    1. [Linux notes](1.3-Linux-notes)
-   1. [Building Qt from Source](1.4-Building-Qt-from-Source)
 1. [Developer Guide](2.-Developer-Guide)
    1. [Part file format](2.1-Part-file-format)
    1. [Sketch file format](2.2-Sketch-file-format)
